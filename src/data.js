@@ -45,7 +45,7 @@ export const featuredProject = {
   highlights: [
     'IoT-based monitoring using ESP32 and sensors for water-quality parameters such as pH, turbidity, and TDS/EC.',
     'LoRa-based data communication with a Raspberry Pi gateway for transmitting sensor readings.',
-     'Mobile dashboard built with React Native to visualize river conditions and environmental data.',
+    //  'Mobile dashboard built with React Native to visualize river conditions and environmental data.',
   ],
   tags: ['React Native', 'Node.js', 'Raspberry Pi', 'Rest APIs', 'IOT (LoRa, ESP32)'],
   image: '/assets/project-facetrack.png',
