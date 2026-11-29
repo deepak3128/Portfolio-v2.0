@@ -43,10 +43,11 @@ export const featuredProject = {
   subtitle: 'Riverfront & Urban Water Bodies Monitoring App',
   description: "Cross-platform mobile application for real-time visualization of river conditions, flood alerts, and environmental data from IoT sensors deployed along the Sabarmati River.",
   highlights: [
-    '97% recognition accuracy with a fine-tuned FaceNet model',
-    'Works on cheap webcams, results in under 3 seconds',
+    'IoT-based monitoring using ESP32 and sensors for water-quality parameters such as pH, turbidity, and TDS/EC.',
+    'LoRa-based data communication with a Raspberry Pi gateway for transmitting sensor readings.',
+     'Mobile dashboard built with React Native to visualize river conditions and environmental data.',
   ],
-  tags: ['React Native', 'Raspberry Pi', 'Rest APIs', 'IOT (LoRa, ESP32)'],
+  tags: ['React Native', 'Node.js', 'Raspberry Pi', 'Rest APIs', 'IOT (LoRa, ESP32)'],
   image: '/assets/project-facetrack.png',
   imageAlt: 'FaceTrack smart attendance dashboard on a laptop',
   // 👇 put your links here
