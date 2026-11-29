@@ -51,7 +51,7 @@ export const featuredProject = {
   imageAlt: 'FaceTrack smart attendance dashboard on a laptop',
   // 👇 put your links here
   github: 'https://github.com/deepak3128/Sabarmati-Smart-RiverWatch',
-  live: 'https://your-live-demo-link.com',
+  live: 'https://drive.google.com/file/d/1xTU2F_FHHX3f4f5iPvIeKDxj__u4GX-c/view?usp=drive_link',
 }
 
 /* ------------------------------------------------------------------
@@ -99,13 +99,13 @@ export const projects = [
     label: 'Web',
     year: '2026',
     title: 'RMS',
-    description: 'Splits trip and hostel expenses between friends, with UPI settle-up. I made it after one too many Goa trips. 5k+ downloads.',
-    tech: ['Kotlin', 'Jetpack Compose', 'Firebase'],
+    description: 'RMS is a complete restaurant management platform for waiter orders, kitchen display, table management, inventory, GST billing, payments, QR menus, and analytics.',
+    tech: ['Next.js', 'React.js', 'TypeScript', 'Prisma', 'Docker'],
     visual: 'visual-pink fit-image',
     image: '/assets/rms.png',
     imageAlt: 'Restroom Management System web based interface',
     github: 'https://github.com/deepak3128/rms',
-    live: 'https://your-live-demo-link.com',
+    live: 'https://rms-indol-mu.vercel.app/',
     liveLabel: 'Live',
     play: true,
   },
